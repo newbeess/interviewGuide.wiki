@@ -1,0 +1,1 @@
+![jvm](https://github.com/newbeess/interviewGuide/blob/master/media/picture/jvm-memory.jpeg)
